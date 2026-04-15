@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">羽毛球计分</string>
+    <string name="total_score_label">大比分</string>
+    <string name="my_side">我方</string>
+    <string name="opponent_side">对方</string>
+    <string name="default_score">0</string>
+    <string name="default_total_score">0</string>
+    <string name="end_match">结束本场</string>
+    <string name="end_day">重置分数</string>
+    <string name="tip_crown">长按切换，旋转调节</string>
+    <string name="dialog_confirm">确认</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_end_match_title">结束本场</string>
+    <string name="dialog_end_match_message">确定要结束当前比赛吗？</string>
+    <string name="dialog_end_day_title">今天结束</string>
+    <string name="dialog_end_day_message">确定要清空所有比分吗？此操作不可撤销。</string>
+    <string name="winner_my">我方获胜！</string>
+    <string name="winner_opponent">对方获胜！</string>
+    <string name="draw">平局！</string>
+</resources>

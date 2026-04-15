@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 背景色 -->
+    <color name="background">#1A1A1A</color>
+    
+    <!-- 文本颜色 -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#888888</color>
+    
+    <!-- 按钮颜色 -->
+    <color name="button_bg">#2D2D2D</color>
+    <color name="button_bg_pressed">#3D3D3D</color>
+    <color name="button_hover">#404040</color>
+    <color name="button_text">#FFFFFF</color>
+    <color name="button_text_secondary">#666666</color>
+    
+    <!-- 危险按钮颜色 -->
+    <color name="button_danger_bg">#8B0000</color>
+    <color name="button_danger_pressed">#A50000</color>
+    
+    <!-- 焦点指示 -->
+    <color name="focus_indicator">#4CAF50</color>
+    <color name="focus_indicator_enhanced">#4CAF50</color>
+    
+    <!-- 分隔线 -->
+    <color name="divider">#333333</color>
+    
+    <!-- 我方颜色 -->
+    <color name="my_side_color">#2196F3</color>
+    <color name="my_side_bg">#0D47A1</color>
+    
+    <!-- 对方颜色 -->
+    <color name="opponent_color">#FF5722</color>
+    <color name="opponent_bg">#BF360C</color>
+</resources>
