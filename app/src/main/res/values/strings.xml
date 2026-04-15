@@ -13,7 +13,7 @@
     <string name="dialog_cancel">取消</string>
     <string name="dialog_end_match_title">结束本场</string>
     <string name="dialog_end_match_message">确定要结束当前比赛吗？</string>
-    <string name="dialog_end_day_title">今天结束</string>
+    <string name="dialog_end_day_title">重置分数</string>
     <string name="dialog_end_day_message">确定要清空所有比分吗？此操作不可撤销。</string>
     <string name="winner_my">我方获胜！</string>
     <string name="winner_opponent">对方获胜！</string>

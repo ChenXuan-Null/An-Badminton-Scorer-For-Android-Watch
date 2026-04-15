@@ -71,7 +71,6 @@ class MainActivity : Activity() {
 
         // 初始化分数管理器
         scoreManager = ScoreManager(this)
-        scoreManager.checkAndLoadData()
 
         // 加载保存的分数
         updateScoreDisplay()
@@ -363,7 +362,6 @@ class MainActivity : Activity() {
     override fun onResume() {
         super.onResume()
         // 恢复分数显示
-        scoreManager.checkAndLoadData()
         updateScoreDisplay()
     }
 
